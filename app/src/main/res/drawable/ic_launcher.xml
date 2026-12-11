@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- 底色 -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M0,0h48v48h-48z" />
+
+    <!-- 学士帽 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,11L45,20.5L24,30L3,20.5z" />
+
+    <!-- 帽穗与底座 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,25.2L12,32.5C12,32.5 17.2,37 24,37C30.8,37 36,32.5 36,32.5L36,25.2L24,30.8z" />
+
+</vector>

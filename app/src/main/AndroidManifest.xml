@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudentMS">
+
+        <!-- 登录界面：应用入口 -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:label="@string/title_login">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 管理员注册界面 -->
+        <activity
+            android:name=".RegisterActivity"
+            android:label="@string/title_register"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 操作主界面 -->
+        <activity
+            android:name=".MainActivity"
+            android:label="@string/title_main" />
+
+        <!-- 添加学生信息 -->
+        <activity
+            android:name=".AddStudentActivity"
+            android:label="@string/title_add"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 删除学生信息 -->
+        <activity
+            android:name=".DeleteStudentActivity"
+            android:label="@string/title_delete"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 修改学生信息 -->
+        <activity
+            android:name=".UpdateStudentActivity"
+            android:label="@string/title_update"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 查询学生信息 -->
+        <activity
+            android:name=".QueryStudentActivity"
+            android:label="@string/title_query" />
+
+    </application>
+
+</manifest>

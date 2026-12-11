@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="28dp"
+    android:paddingBottom="28dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="请选择要执行的操作"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btn_add"
+        style="@style/AppButton"
+        android:layout_marginTop="20dp"
+        android:text="@string/menu_add" />
+
+    <Button
+        android:id="@+id/btn_delete"
+        style="@style/AppButton"
+        android:text="@string/menu_delete" />
+
+    <Button
+        android:id="@+id/btn_update"
+        style="@style/AppButton"
+        android:text="@string/menu_update" />
+
+    <Button
+        android:id="@+id/btn_query"
+        style="@style/AppButton"
+        android:text="@string/menu_query" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btn_logout"
+        style="@style/AppButtonSecondary"
+        android:text="@string/btn_logout" />
+
+</LinearLayout>

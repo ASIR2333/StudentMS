@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="28dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp">
+
+            <TextView
+                style="@style/AppLabel"
+                android:text="学号" />
+
+            <EditText
+                android:id="@+id/et_add_sno"
+                style="@style/AppEditText"
+                android:layout_marginTop="6dp"
+                android:hint="@string/hint_sno"
+                android:inputType="number"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/AppLabel"
+                android:layout_marginTop="14dp"
+                android:text="姓名" />
+
+            <EditText
+                android:id="@+id/et_add_name"
+                style="@style/AppEditText"
+                android:layout_marginTop="6dp"
+                android:hint="@string/hint_name"
+                android:inputType="text"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/AppLabel"
+                android:layout_marginTop="14dp"
+                android:text="专业" />
+
+            <EditText
+                android:id="@+id/et_add_major"
+                style="@style/AppEditText"
+                android:layout_marginTop="6dp"
+                android:hint="@string/hint_major"
+                android:inputType="text"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/AppLabel"
+                android:layout_marginTop="14dp"
+                android:text="班级" />
+
+            <EditText
+                android:id="@+id/et_add_clazz"
+                style="@style/AppEditText"
+                android:layout_marginTop="6dp"
+                android:hint="@string/hint_clazz"
+                android:inputType="text"
+                android:maxLines="1" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_add_submit"
+            style="@style/AppButton"
+            android:text="@string/btn_add" />
+
+    </LinearLayout>
+
+</ScrollView>

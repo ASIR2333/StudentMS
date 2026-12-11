@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">学生信息管理系统</string>
+
+    <string name="title_login">管理员登录</string>
+    <string name="title_register">管理员注册</string>
+    <string name="title_main">操作主界面</string>
+    <string name="title_add">添加学生信息</string>
+    <string name="title_delete">删除学生信息</string>
+    <string name="title_update">修改学生信息</string>
+    <string name="title_query">查询学生信息</string>
+
+    <string name="login_welcome">欢迎进入山东华宇工学院学生信息管理系统！</string>
+    <string name="login_subtitle">请使用管理员账号登录</string>
+
+    <string name="hint_username">用户名</string>
+    <string name="hint_password">密码</string>
+    <string name="hint_password_confirm">确认密码</string>
+    <string name="hint_sno">学号</string>
+    <string name="hint_name">姓名</string>
+    <string name="hint_major">专业</string>
+    <string name="hint_clazz">班级</string>
+
+    <string name="label_remember">记住用户名和密码</string>
+    <string name="btn_login">登  录</string>
+    <string name="btn_to_register">还没账号？去注册</string>
+    <string name="btn_register">注  册</string>
+    <string name="btn_back_login">返回登录</string>
+    <string name="btn_add">添  加</string>
+    <string name="btn_query_student">查  询</string>
+    <string name="btn_delete">删  除</string>
+    <string name="btn_update">修  改</string>
+    <string name="btn_back">返  回</string>
+    <string name="btn_logout">退出登录</string>
+
+    <string name="menu_add">添加学生信息</string>
+    <string name="menu_delete">删除学生信息</string>
+    <string name="menu_update">修改学生信息</string>
+    <string name="menu_query">查询学生信息</string>
+
+    <string name="tip_input_empty">请输入用户名和密码</string>
+    <string name="tip_input_all">请把信息填写完整</string>
+    <string name="tip_user_not_exist">该用户不存在，请先注册</string>
+    <string name="tip_wrong_password">用户名或密码错误</string>
+    <string name="tip_login_success">登录成功</string>
+    <string name="tip_register_success">注册成功</string>
+    <string name="tip_register_fail">注册失败，请重试</string>
+    <string name="tip_password_mismatch">两次输入的密码不一致</string>
+    <string name="tip_user_exists">该用户名已被注册</string>
+    <string name="tip_sno_exists">该学号已存在</string>
+    <string name="tip_add_success">添加成功</string>
+    <string name="tip_add_fail">添加失败，请重试</string>
+    <string name="tip_delete_success">删除成功</string>
+    <string name="tip_delete_fail">删除失败，请重试</string>
+    <string name="tip_update_success">修改成功</string>
+    <string name="tip_update_fail">修改失败，请重试</string>
+    <string name="tip_student_not_found">未找到该学号的学生信息</string>
+    <string name="tip_input_sno">请先输入学号</string>
+
+    <string name="dialog_delete_title">确认删除</string>
+    <string name="dialog_delete_message">确定要删除学号 %1$s 的学生信息吗？</string>
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_cancel">取消</string>
+
+    <string name="label_filter_major">专业筛选</string>
+    <string name="label_sort">排序方式</string>
+    <string name="label_all">全部</string>
+    <string name="label_count">共 %1$d 条</string>
+    <string name="label_result_empty">请输入学号后点击查询</string>
+
+    <string name="sort_sno_asc">学号升序</string>
+    <string name="sort_sno_desc">学号降序</string>
+    <string name="sort_name_asc">姓名升序</string>
+    <string name="sort_major_asc">按专业分组</string>
+</resources>
